@@ -92,6 +92,7 @@ These methods help identify unusually high observations relative to different re
 - The common IQR method identified 1,161 potential high outliers, while city-specific thresholds identified 284.
 
 ## Visualisations
+![Average AQI by City](reports/figures/average_aqi_by_city.png)
 
 The project includes the following visualisations:
 
